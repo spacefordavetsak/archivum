@@ -35,7 +35,7 @@
   <script src="wordmark.js" defer></script>
   <script src="landing.js?v=prologue-reveal-1" defer></script>
   <script src="science.js?v=speed-140" defer></script>
-  <script src="app.js?v=hide-emergent-login-1" defer></script>
+  <script src="app.js?v=remove-login-ui-1" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -44,7 +44,6 @@
       <div class="header-actions">
         <button class="text-button search-trigger" id="open-search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span data-i18n="search">Поиск</span></button>
         <button id="language-toggle" class="language-button" aria-label="Switch to English">EN</button>
-        <button id="open-login" class="text-button" data-i18n="login">Вход</button>
       </div>
     </nav>
   </header>
@@ -60,12 +59,6 @@
     <div class="dialog-bottom"><span data-i18n="searchHint">Поиск по разделам и названиям материалов</span><kbd>ESC</kbd></div>
   </dialog>
 
-  <dialog id="login-dialog" class="login-dialog" aria-labelledby="login-title">
-    <div class="dialog-top"><span class="eyebrow">◆ ARCHIVUM</span><button class="icon-button" data-close aria-label="Закрыть">×</button></div>
-    <h2 id="login-title" data-i18n="loginTitle">Вход в архив</h2>
-    <p data-i18n="loginText">Управление существующими материалами доступно в исходном архиве. Вход откроется в новой вкладке.</p>
-    <a class="solid-button" href="https://reference-library.preview.emergentagent.com/admin/login" target="_blank" rel="noopener noreferrer"><span data-i18n="loginAction">Перейти к входу</span><span aria-hidden="true">↗</span></a>
-  </dialog>
 </body>
 </html>
 
