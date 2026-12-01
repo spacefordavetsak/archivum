@@ -1,4 +1,3 @@
-const SOURCE = 'https://reference-library.preview.emergentagent.com';
 const sections = [
   { id:'philosophy',ru:'Философия',en:'Philosophy',image:true,ruDesc:'Идеи, формирующие взгляд на мир. Трактаты, мыслители и конспекты философских трудов.',enDesc:'Ideas that shape our view of the world. Treatises, thinkers, and notes on philosophical works.' },
   { id:'religion',ru:'Религия',en:'Religion',image:true,ruDesc:'Религии, традиции и тексты. Конспекты и заметки о духовной культуре.',enDesc:'Religions, traditions, and texts. Notes on spiritual culture.' },

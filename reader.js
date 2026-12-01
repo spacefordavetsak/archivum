@@ -16,9 +16,9 @@ const readerCopy = {
 };
 const readerText=key=>readerCopy[language][key];
 function readerPartCount(count){if(language==='en')return `${count} sections`;const end=count%10,lastTwo=count%100;return `${count} ${end===1&&lastTwo!==11?'раздел':end>=2&&end<=4&&(lastTwo<12||lastTwo>14)?'раздела':'разделов'}`}
-function noteLinkAttributes(note){return localNoteIds.has(note.id)?`href="#/note/${note.id}"`:`href="${SOURCE}/note/${note.id}" target="_blank" rel="noopener noreferrer"`}
-function noteAction(note){return localNoteIds.has(note.id)?readerText('read'):text('source')}
-function noteArrow(note){return localNoteIds.has(note.id)?'→':'↗'}
+function noteLinkAttributes(note){return `href="#/note/${note.id}"`}
+function noteAction(note){return readerText('read')}
+function noteArrow(note){return '→'}
 function readerRoute(){const parts=location.hash.replace(/^#\/?/,'').split('/');return {type:parts[0],id:parts[1],anchor:parts[2]}}
 
 function drawContents(note,data,query='',target='reader-toc-links'){
