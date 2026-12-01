@@ -1,4 +1,7 @@
 const SOURCE = 'https://reference-library.preview.emergentagent.com';
+const loginButton = document.getElementById('open-login');
+const isEmergentAgentHost = location.hostname === 'emergentagent.com' || location.hostname.endsWith('.emergentagent.com');
+if (isEmergentAgentHost) loginButton?.remove();
 const sections = [
   { id:'philosophy',ru:'Философия',en:'Philosophy',image:true,ruDesc:'Идеи, формирующие взгляд на мир. Трактаты, мыслители и конспекты философских трудов.',enDesc:'Ideas that shape our view of the world. Treatises, thinkers, and notes on philosophical works.' },
   { id:'religion',ru:'Религия',en:'Religion',image:true,ruDesc:'Религии, традиции и тексты. Конспекты и заметки о духовной культуре.',enDesc:'Religions, traditions, and texts. Notes on spiritual culture.' },
@@ -210,7 +213,7 @@ function renderSearch(){
 }
 
 document.getElementById('open-search').addEventListener('click',()=>{searchInput.value='';renderSearch();searchDialog.showModal();searchInput.focus()});
-document.getElementById('open-login').addEventListener('click',()=>document.getElementById('login-dialog').showModal());
+loginButton?.addEventListener('click',()=>document.getElementById('login-dialog').showModal());
 searchInput.addEventListener('input',renderSearch);
 document.getElementById('search-results').addEventListener('click',event=>{if(event.target.closest('a'))searchDialog.close()});
 document.getElementById('language-toggle').addEventListener('click',()=>{language=language==='ru'?'en':'ru';try{localStorage.setItem('archivum-language',language)}catch{}render()});
