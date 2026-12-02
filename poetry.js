@@ -264,7 +264,21 @@ function poetPage(id){
           <cite>Валерий Брюсов</cite>
         </blockquote>
       </div>`:''}
-    ${!['horace','derzhavin','balmont','boratynsky','bryusov'].includes(id)?`
+    ${id==='bunin'?`
+      <div class="horace-feature">
+        <figure>
+          <img src="${escapeHTML(author.image)}" alt="${language==='ru'?'Портрет Ивана Алексеевича Бунина':'Portrait of Ivan Alekseyevich Bunin'}" loading="eager">
+        </figure>
+        <blockquote lang="ru">
+          <span class="horace-ornament" aria-hidden="true">◆</span>
+          <p>Не пугай меня грозою:<br>
+             Весел грохот вешних бурь!<br>
+             После бури над землею<br>
+             Светит радостней лазурь...</p>
+          <cite>Иван Алексеевич Бунин</cite>
+        </blockquote>
+      </div>`:''}
+    ${!['horace','derzhavin','balmont','boratynsky','bryusov','bunin'].includes(id)?`
       <div class="horace-feature poet-portrait-feature">
         <figure>
           <img src="${escapeHTML(id==='lorca'?'assets/lorca-portrait-1933.jpg':author.image)}" alt="${escapeHTML(label(author))}" loading="eager">
