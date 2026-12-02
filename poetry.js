@@ -253,7 +253,18 @@ function poetPage(id){
           <cite>Евгений Абрамович Боратынский · 1823 г.</cite>
         </blockquote>
       </div>`:''}
-    ${!['horace','derzhavin','balmont','boratynsky'].includes(id)?`
+    ${id==='bryusov'?`
+      <div class="horace-feature">
+        <figure>
+          <img src="${escapeHTML(author.image)}" alt="${language==='ru'?'Портрет Валерия Яковлевича Брюсова':'Portrait of Valery Yakovlevich Bryusov'}" loading="eager">
+        </figure>
+        <blockquote lang="ru">
+          <span class="horace-ornament" aria-hidden="true">◆</span>
+          <p>О закрой свои бледные ноги…</p>
+          <cite>Валерий Брюсов</cite>
+        </blockquote>
+      </div>`:''}
+    ${!['horace','derzhavin','balmont','boratynsky','bryusov'].includes(id)?`
       <div class="horace-feature poet-portrait-feature">
         <figure>
           <img src="${escapeHTML(id==='lorca'?'assets/lorca-portrait-1933.jpg':author.image)}" alt="${escapeHTML(label(author))}" loading="eager">
