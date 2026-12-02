@@ -18,7 +18,22 @@ const literatureCollections=[
   {id:'literature-spanish',section:'literature',ru:'Испанская литература',en:'Spanish Literature',image:'assets/spanish-literature-vargas-llosa.jpeg',imagePosition:'center 73%',ruDesc:'Произведения и авторы испанской литературы.',enDesc:'Works and authors of Spanish literature.'},
   {id:'literature-russian',section:'literature',ru:'Русская литература',en:'Russian Literature',image:'assets/russian-literature-portrait.jpg',imagePosition:'center 32%',ruDesc:'Произведения и авторы русской литературы.',enDesc:'Works and authors of Russian literature.'}
 ];
-const archiveCollections=()=>[...philosophyCollections,...historyCollections,...religionCollections,...literatureCollections];
+const literatureAuthors=[
+  {id:'american-frank-herbert',parent:'literature-american',section:'literature',ru:'Фрэнк Герберт',en:'Frank Herbert',ruDesc:'Произведения Фрэнка Герберта.',enDesc:'Works by Frank Herbert.'},
+  {id:'american-theodore-dreiser',parent:'literature-american',section:'literature',ru:'Теодор Драйзер',en:'Theodore Dreiser',ruDesc:'Произведения Теодора Драйзера.',enDesc:'Works by Theodore Dreiser.'},
+  {id:'american-washington-irving',parent:'literature-american',section:'literature',ru:'Вашингтон Ирвинг',en:'Washington Irving',ruDesc:'Произведения Вашингтона Ирвинга.',enDesc:'Works by Washington Irving.'},
+  {id:'american-james-fenimore-cooper',parent:'literature-american',section:'literature',ru:'Джеймс Фенимор Купер',en:'James Fenimore Cooper',ruDesc:'Произведения Джеймса Фенимора Купера.',enDesc:'Works by James Fenimore Cooper.'},
+  {id:'american-nathaniel-hawthorne',parent:'literature-american',section:'literature',ru:'Натаниэль Готорн',en:'Nathaniel Hawthorne',ruDesc:'Произведения Натаниэля Готорна.',enDesc:'Works by Nathaniel Hawthorne.'},
+  {id:'american-herman-melville',parent:'literature-american',section:'literature',ru:'Герман Мелвилл',en:'Herman Melville',ruDesc:'Произведения Германа Мелвилла.',enDesc:'Works by Herman Melville.'},
+  {id:'american-henry-david-thoreau',parent:'literature-american',section:'literature',ru:'Генри Торо',en:'Henry David Thoreau',ruDesc:'Произведения Генри Торо.',enDesc:'Works by Henry David Thoreau.'},
+  {id:'american-edgar-allan-poe',parent:'literature-american',section:'literature',ru:'Эдгар Аллан По',en:'Edgar Allan Poe',ruDesc:'Произведения Эдгара Аллана По.',enDesc:'Works by Edgar Allan Poe.'},
+  {id:'american-mark-twain',parent:'literature-american',section:'literature',ru:'Марк Твен',en:'Mark Twain',ruDesc:'Произведения Марка Твена.',enDesc:'Works by Mark Twain.'},
+  {id:'american-o-henry',parent:'literature-american',section:'literature',ru:'О. Генри',en:'O. Henry',ruDesc:'Произведения О. Генри.',enDesc:'Works by O. Henry.'},
+  {id:'american-jack-london',parent:'literature-american',section:'literature',ru:'Джек Лондон',en:'Jack London',ruDesc:'Произведения Джека Лондона.',enDesc:'Works by Jack London.'},
+  {id:'american-ernest-hemingway',parent:'literature-american',section:'literature',ru:'Эрнест Хемингуэй',en:'Ernest Hemingway',ruDesc:'Произведения Эрнеста Хемингуэя.',enDesc:'Works by Ernest Hemingway.'},
+  {id:'american-william-faulkner',parent:'literature-american',section:'literature',ru:'Уильям Фолкнер',en:'William Faulkner',image:'assets/american-literature-faulkner.jpeg',imagePosition:'center 19%',ruDesc:'Произведения Уильяма Фолкнера.',enDesc:'Works by William Faulkner.'}
+];
+const archiveCollections=()=>[...philosophyCollections,...historyCollections,...religionCollections,...literatureCollections,...literatureAuthors];
 const collectionHref=collection=>collection.noteId?`#/note/${collection.noteId}`:`#/collection/${collection.id}`;
 const platoDialogues=[
   {id:'apology',ru:'Апология Сократа',en:'Apology of Socrates'},
@@ -70,9 +85,12 @@ function collectionPage(id){
   if(!collection){main.innerHTML=`<section class="subpage"><h1>${text('notFound')}</h1><a class="underlined-link" href="#/">${text('home')}</a></section>`;return}
   if(collection.noteId){location.replace(collectionHref(collection));return}
   const section=sections.find(item=>item.id===(collection.section||'philosophy'));
+  const parent=collection.parent?archiveCollections().find(item=>item.id===collection.parent):null;
+  const backHref=parent?collectionHref(parent):`#/section/${section.id}`,backLabel=parent?label(parent):label(section);
   const authors=historians.filter(item=>item.collection===id),items=notes.filter(note=>note.collection===id&&!note.historian);
-  const cards=[...items.map(note=>({...note,note,meta:`RU · ${noteArrow(note)}`})),...authors.map(author=>({...author,href:`#/historian/${author.id}`,meta:`${historianNotes(author.id).length} ${text('materialShort')}`}))];
-  main.innerHTML=`<section class="subpage collection-page"><a class="back-link" href="#/section/${section.id}"><span aria-hidden="true">←</span>${label(section)}</a><div class="eyebrow">${label(section)} · ${notes.filter(note=>note.collection===id).length} ${text('materialShort')}</div><h1>${label(collection)}</h1><p class="section-description">${desc(collection)}</p>${cards.length?renderArchiveBlocks(cards):`<div class="empty-section"><span class="diamond" aria-hidden="true">◆</span><h2>${philosophyText('emptyTitle')}</h2><p>${text('emptyText')}</p><a class="underlined-link" href="#/section/${section.id}">${label(section)}</a></div>`}</section>`;
+  const childAuthors=literatureAuthors.filter(item=>item.parent===id);
+  const cards=[...items.map(note=>({...note,note,meta:`RU · ${noteArrow(note)}`})),...authors.map(author=>({...author,href:`#/historian/${author.id}`,meta:`${historianNotes(author.id).length} ${text('materialShort')}`})),...childAuthors.map(author=>({...author,href:collectionHref(author),meta:`${notes.filter(note=>note.collection===author.id).length} ${text('materialShort')}`}))];
+  main.innerHTML=`<section class="subpage collection-page"><a class="back-link" href="${backHref}"><span aria-hidden="true">←</span>${backLabel}</a><div class="eyebrow">${label(section)} · ${notes.filter(note=>note.collection===id).length} ${text('materialShort')}</div><h1>${label(collection)}</h1><p class="section-description">${desc(collection)}</p>${cards.length?renderArchiveBlocks(cards):`<div class="empty-section"><span class="diamond" aria-hidden="true">◆</span><h2>${philosophyText('emptyTitle')}</h2><p>${text('emptyText')}</p><a class="underlined-link" href="${backHref}">${backLabel}</a></div>`}</section>`;
   document.title=`${label(collection)} — ARCHIVUM`;
 }
 const dialogueNotes=id=>notes.filter(note=>note.dialogue===id);
