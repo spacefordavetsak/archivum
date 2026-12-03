@@ -33,6 +33,35 @@ const literatureAuthors=[
   {id:'american-ernest-hemingway',parent:'literature-american',section:'literature',ru:'Эрнест Хемингуэй',en:'Ernest Hemingway',ruDesc:'Произведения Эрнеста Хемингуэя.',enDesc:'Works by Ernest Hemingway.'},
   {id:'american-william-faulkner',parent:'literature-american',section:'literature',ru:'Уильям Фолкнер',en:'William Faulkner',image:'assets/american-literature-faulkner.jpeg',imagePosition:'center 19%',ruDesc:'Произведения Уильяма Фолкнера.',enDesc:'Works by William Faulkner.'}
 ];
+literatureAuthors.push(
+  {id:'french-francois-rabelais',parent:'literature-french',section:'literature',ru:'Франсуа Рабле',en:'François Rabelais',ruDesc:'Произведения Франсуа Рабле.',enDesc:'Works by François Rabelais.'},
+  {id:'french-michel-de-montaigne',parent:'literature-french',section:'literature',ru:'Мишель де Монтень',en:'Michel de Montaigne',ruDesc:'Произведения Мишеля де Монтеня.',enDesc:'Works by Michel de Montaigne.'},
+  {id:'french-marguerite-de-navarre',parent:'literature-french',section:'literature',ru:'Маргарита Наваррская',en:'Marguerite de Navarre',ruDesc:'Произведения Маргариты Наваррской.',enDesc:'Works by Marguerite de Navarre.'},
+  {id:'french-moliere',parent:'literature-french',section:'literature',ru:'Мольер',en:'Molière',ruDesc:'Произведения Мольера.',enDesc:'Works by Molière.'},
+  {id:'french-jean-racine',parent:'literature-french',section:'literature',ru:'Жан Расин',en:'Jean Racine',ruDesc:'Произведения Жана Расина.',enDesc:'Works by Jean Racine.'},
+  {id:'french-jean-de-la-fontaine',parent:'literature-french',section:'literature',ru:'Жан де Лафонтен',en:'Jean de La Fontaine',ruDesc:'Произведения Жана де Лафонтена.',enDesc:'Works by Jean de La Fontaine.'},
+  {id:'french-voltaire',parent:'literature-french',section:'literature',ru:'Вольтер',en:'Voltaire',ruDesc:'Произведения Вольтера.',enDesc:'Works by Voltaire.'},
+  {id:'french-jean-jacques-rousseau',parent:'literature-french',section:'literature',ru:'Жан-Жак Руссо',en:'Jean-Jacques Rousseau',ruDesc:'Произведения Жан-Жака Руссо.',enDesc:'Works by Jean-Jacques Rousseau.'},
+  {id:'french-denis-diderot',parent:'literature-french',section:'literature',ru:'Дени Дидро',en:'Denis Diderot',ruDesc:'Произведения Дени Дидро.',enDesc:'Works by Denis Diderot.'},
+  {id:'french-pierre-choderlos-de-laclos',parent:'literature-french',section:'literature',ru:'Пьер Шодерло де Лакло',en:'Pierre Choderlos de Laclos',ruDesc:'Произведения Пьера Шодерло де Лакло.',enDesc:'Works by Pierre Choderlos de Laclos.'},
+  {id:'french-victor-hugo',parent:'literature-french',section:'literature',ru:'Виктор Гюго',en:'Victor Hugo',ruDesc:'Произведения Виктора Гюго.',enDesc:'Works by Victor Hugo.'},
+  {id:'french-simone-de-beauvoir',parent:'literature-french',section:'literature',ru:'Симона де Бовуар',en:'Simone de Beauvoir',ruDesc:'Произведения Симоны де Бовуар.',enDesc:'Works by Simone de Beauvoir.'},
+  {id:'french-gustave-flaubert',parent:'literature-french',section:'literature',ru:'Гюстав Флобер',en:'Gustave Flaubert',ruDesc:'Произведения Гюстава Флобера.',enDesc:'Works by Gustave Flaubert.'},
+  {id:'french-honore-de-balzac',parent:'literature-french',section:'literature',ru:'Оноре де Бальзак',en:'Honoré de Balzac',ruDesc:'Произведения Оноре де Бальзака.',enDesc:'Works by Honoré de Balzac.'},
+  {id:'french-albert-camus',parent:'literature-french',section:'literature',ru:'Альбер Камю',en:'Albert Camus',ruDesc:'Произведения Альбера Камю.',enDesc:'Works by Albert Camus.'},
+  {id:'french-jean-paul-sartre',parent:'literature-french',section:'literature',ru:'Жан-Поль Сартр',en:'Jean-Paul Sartre',ruDesc:'Произведения Жана-Поля Сартра.',enDesc:'Works by Jean-Paul Sartre.'},
+  {id:'french-alfred-de-vigny',parent:'literature-french',section:'literature',ru:'Альфред де Виньи',en:'Alfred de Vigny',ruDesc:'Произведения Альфреда де Виньи.',enDesc:'Works by Alfred de Vigny.'},
+  {id:'french-marcel-proust',parent:'literature-french',section:'literature',ru:'Марсель Пруст',en:'Marcel Proust',image:'assets/french-literature-proust.jpeg',imagePosition:'center 28%',ruDesc:'Произведения Марселя Пруста.',enDesc:'Works by Marcel Proust.'},
+  {id:'french-francoise-sagan',parent:'literature-french',section:'literature',ru:'Франсуаза Саган',en:'Françoise Sagan',ruDesc:'Произведения Франсуазы Саган.',enDesc:'Works by Françoise Sagan.'},
+  {id:'french-stendhal',parent:'literature-french',section:'literature',ru:'Стендаль',en:'Stendhal',ruDesc:'Произведения Стендаля.',enDesc:'Works by Stendhal.'},
+  {id:'french-george-sand',parent:'literature-french',section:'literature',ru:'Жорж Санд',en:'George Sand',ruDesc:'Произведения Жорж Санд.',enDesc:'Works by George Sand.'},
+  {id:'french-alexandre-dumas',parent:'literature-french',section:'literature',ru:'Александр Дюма',en:'Alexandre Dumas',ruDesc:'Произведения Александра Дюма.',enDesc:'Works by Alexandre Dumas.'},
+  {id:'french-theophile-gautier',parent:'literature-french',section:'literature',ru:'Теофиль Готье',en:'Théophile Gautier',ruDesc:'Произведения Теофиля Готье.',enDesc:'Works by Théophile Gautier.'},
+  {id:'french-jules-verne',parent:'literature-french',section:'literature',ru:'Жюль Верн',en:'Jules Verne',ruDesc:'Произведения Жюля Верна.',enDesc:'Works by Jules Verne.'},
+  {id:'french-guy-de-maupassant',parent:'literature-french',section:'literature',ru:'Ги де Мопассан',en:'Guy de Maupassant',ruDesc:'Произведения Ги де Мопассана.',enDesc:'Works by Guy de Maupassant.'},
+  {id:'french-emile-zola',parent:'literature-french',section:'literature',ru:'Эмиль Золя',en:'Émile Zola',ruDesc:'Произведения Эмиля Золя.',enDesc:'Works by Émile Zola.'},
+  {id:'french-henri-de-regnier',parent:'literature-french',section:'literature',ru:'Анри де Ренье',en:'Henri de Régnier',ruDesc:'Произведения Анри де Ренье.',enDesc:'Works by Henri de Régnier.'}
+);
 const archiveCollections=()=>[...philosophyCollections,...historyCollections,...religionCollections,...literatureCollections,...literatureAuthors];
 const collectionHref=collection=>collection.noteId?`#/note/${collection.noteId}`:`#/collection/${collection.id}`;
 const platoDialogues=[
