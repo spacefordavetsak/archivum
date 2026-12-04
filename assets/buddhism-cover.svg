@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="A seated Buddha in a quiet stone temple alcove">
+  <defs>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#263b37"/>
+      <stop offset=".55" stop-color="#53685c"/>
+      <stop offset="1" stop-color="#a58e68"/>
+    </linearGradient>
+    <linearGradient id="stone" x2="1" y2="1">
+      <stop stop-color="#d7c6a0"/>
+      <stop offset=".5" stop-color="#9f9277"/>
+      <stop offset="1" stop-color="#5c6258"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#e9d8a8" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#d0bd8e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="robe" x2="0" y2="1">
+      <stop stop-color="#a47b4e"/>
+      <stop offset="1" stop-color="#654d38"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values=".25 0 0 0 .4 .25 0 0 0 .36 .25 0 0 0 .27 0 0 0 .12 0"/>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#ground)"/>
+  <path d="M0 0h900v72H0z" fill="#172a28" opacity=".55"/>
+  <path d="M0 72h112v423H0zm788 0h112v423H788z" fill="#263a35"/>
+  <path d="M84 500V220C84 83 225 28 450 28s366 55 366 192v280h-48V221c0-112-120-151-318-151S132 109 132 221v279z" fill="#c1ad83" opacity=".7"/>
+  <path d="M137 500V225C137 119 248 83 450 83s313 36 313 142v275z" fill="#263833"/>
+  <ellipse cx="450" cy="230" rx="214" ry="210" fill="url(#glow)"/>
+  <circle cx="450" cy="209" r="113" fill="none" stroke="#d8c694" stroke-width="3" opacity=".7"/>
+  <circle cx="450" cy="209" r="127" fill="none" stroke="#d8c694" stroke-width="1" opacity=".36"/>
+  <path d="M290 500c10-66 37-118 84-151 22-16 47-24 76-24s54 8 76 24c47 33 74 85 84 151z" fill="url(#robe)"/>
+  <path d="M365 347c14 40 44 66 85 66s71-26 85-66l31 20c-18 66-59 106-116 106s-98-40-116-106z" fill="#c5a06a" opacity=".84"/>
+  <path d="M343 495c39-43 75-62 107-62s68 19 107 62l-29 12H372z" fill="#d5bb86"/>
+  <path d="M371 244c0-70 31-119 79-119s79 49 79 119c0 52-24 89-79 99-55-10-79-47-79-99z" fill="url(#stone)"/>
+  <path d="M376 190c12-53 40-83 74-83 36 0 64 30 75 83-16-18-43-28-75-28s-59 10-74 28z" fill="#5a5a4d"/>
+  <path d="M434 130c0-12 7-20 16-20s16 8 16 20-7 19-16 19-16-7-16-19z" fill="#a99b7c"/>
+  <path d="M397 222c14-8 28-8 42 0m22 0c14-8 28-8 42 0" fill="none" stroke="#48483e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M403 232c10 8 21 8 31 0m32 0c10 8 21 8 31 0" fill="none" stroke="#383a34" stroke-width="3" stroke-linecap="round"/>
+  <path d="M450 230c-4 18-8 31-10 38 6 6 14 7 21 2" fill="none" stroke="#696451" stroke-width="4" stroke-linecap="round"/>
+  <path d="M430 287c13 8 27 8 40 0" fill="none" stroke="#514f43" stroke-width="4" stroke-linecap="round"/>
+  <path d="M373 216c-19 6-24 26-21 51 3 19 10 31 21 34m154-85c19 6 24 26 21 51-3 19-10 31-21 34" fill="none" stroke="#9d9075" stroke-width="12"/>
+  <path d="M373 394c29 27 55 41 77 41m77-41c-29 27-55 41-77 41" fill="none" stroke="#d1b37c" stroke-width="4" opacity=".65"/>
+  <path d="M235 500h430v36H235z" fill="#303b34"/>
+  <path d="M270 536c40-33 81-33 122 0 39-33 79-33 119 0 40-33 80-33 119 0" fill="none" stroke="#c9a974" stroke-width="5" opacity=".78"/>
+  <path d="M0 555c148-24 281-29 450-10 169-19 302-14 450 10v45H0z" fill="#182a27" opacity=".55"/>
+  <g fill="#d6c393" opacity=".5">
+    <circle cx="185" cy="162" r="2"/><circle cx="229" cy="286" r="2"/><circle cx="714" cy="178" r="2"/><circle cx="678" cy="310" r="2"/>
+    <circle cx="208" cy="390" r="1.5"/><circle cx="704" cy="397" r="1.5"/>
+  </g>
+  <rect width="900" height="600" fill="#bda875" opacity=".16" filter="url(#grain)"/>
+</svg>

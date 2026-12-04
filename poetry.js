@@ -260,7 +260,7 @@ function poetPage(id){
         </figure>
         <blockquote lang="ru">
           <span class="horace-ornament" aria-hidden="true">◆</span>
-          <p>О закрой свои бледные ноги…</p>
+          <p>О закрой свои бледные ноги.</p>
           <cite>Валерий Брюсов</cite>
         </blockquote>
       </div>`:''}

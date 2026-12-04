@@ -7,6 +7,7 @@ const readingCache = new Map();
 const noteContentVersions = new Map([
   [bronzeReferenceId, 'overview-2'],
   ...['batyushkov-lais','batyushkov-friendship','batyushkov-greek-anthology','batyushkov-malvina','batyushkov-vyazemsky','batyushkov-my-genius','batyushkov-to-turgenev','batyushkov-french-women','boratynsky-razuverenie','boratynsky-ona','boratynsky-priznanie','boratynsky-moi-dar-ubog','boratynsky-muza','boratynsky-lyubov-i-druzhba','boratynsky-smert','boratynsky-potselui','boratynsky-uverenie','boratynsky-vse-mysl-da-mysl','boratynsky-ty-byl-li-gordyi-rim','boratynsky-doroga-zhizni','boratynsky-v-glushi-lesov-schastliv-odin','boratynsky-kogda-ditya-i-strasti-i-somnenya'].map(id=>[id,'1']),
+  ...['derzhavin-crown-of-immortality','derzhavin-gift','bryusov-yunomu-poetu','bryusov-sonet-k-forme','bryusov-demon-samoubiystva','painting-favourites'].map(id=>[id,'corrections-2026-12-04']),
   ['my-poem-beginnings', '1'],
   ['plato-republic-5-analysis', 'full-1'],
   ['plato-sophist-analysis', 'original-restored-1'],
