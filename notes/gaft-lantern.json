@@ -1,0 +1,13 @@
+{
+  "html": "<div class=\"horace-poem\"><h2 id=\"s-1\">Фонарь</h2>\n<p class=\"horace-poem-credit\">Валентин Гафт</p>\n<p class=\"horace-stanza\">Я вам, фонарь, хочу сказать одно:<br>Служа искусству света беззаветно,<br>Вы освещали так порой дерьмо,<br>Что становилось и оно заметно.</p></div>",
+  "toc": [
+    {
+      "id": "s-1",
+      "title": "Фонарь",
+      "level": 2
+    }
+  ],
+  "words": 20,
+  "images": 0,
+  "language": "ru"
+}

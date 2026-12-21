@@ -1,0 +1,13 @@
+{
+  "html": "<div class=\"horace-poem\"><h2 id=\"s-1\">Вода</h2>\n<p class=\"horace-poem-credit\">Валентин Гафт</p>\n<p class=\"horace-stanza\">Потоп – страшнее нет угрозы,<br>Но явны признаки Беды,<br>Смертелен уровень воды,<br>Когда в неё впадают – Слёзы!</p></div>",
+  "toc": [
+    {
+      "id": "s-1",
+      "title": "Вода",
+      "level": 2
+    }
+  ],
+  "words": 18,
+  "images": 0,
+  "language": "ru"
+}

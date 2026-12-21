@@ -1,0 +1,13 @@
+{
+  "html": "<div class=\"horace-poem\"><h2 id=\"s-1\">Крот</h2>\n<p class=\"horace-poem-credit\">Валентин Гафт</p>\n<p class=\"horace-stanza\">Есть у крота секрет,<br>Известный лишь ему,<br>Он вечно ищет свет,<br>Предпочитая тьму.</p></div>",
+  "toc": [
+    {
+      "id": "s-1",
+      "title": "Крот",
+      "level": 2
+    }
+  ],
+  "words": 13,
+  "images": 0,
+  "language": "ru"
+}
